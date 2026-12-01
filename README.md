@@ -23,9 +23,11 @@ An English draughts (8x8 checkers, OpenSpiel dialect) engine in a single
   for men and kings, and a trade term that grows as pieces come off.
 
 Local practice trials against the house ladder (the kit's own env and
-scorer) rated it 1377 and 1303 Elo on the first two practice instances —
-around the ladder's nodes-125k rung (1385), well above the depth-8 rung
-(1235).
+scorer) rated the engine 1377 and 1303 Elo on the first two practice
+instances, and the packed `main.py` itself 1310 Elo on a repeat of the
+first instance — around the ladder's nodes-125k rung (1385), well above
+the depth-8 rung (1235). Total thinking time stayed near 260 of the
+360 seconds the trial clock allows.
 
 ## Layout
 
